@@ -1,0 +1,33 @@
+.product-logos {
+  width: 100%;
+  overflow: hidden;
+  background: #000;
+  padding: 80px 0; /* Increased top & bottom padding */
+}
+
+.logo-track {
+  display: flex;
+  gap: 60px;
+  width: max-content;
+  animation: scrollLogos 25s linear infinite;
+}
+
+.logo-track img {
+  height: 40px;
+  opacity: 0.6;
+  transition: 0.3s ease;
+}
+
+.logo-track img:hover {
+  opacity: 1;
+  transform: scale(1.1);
+}
+
+@keyframes scrollLogos {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
